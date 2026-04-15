@@ -1,0 +1,17 @@
+[
+  {"id": "evet",      "name": "Evet",        "text": "Evet"},
+  {"id": "hayir",     "name": "Hayır",       "text": "Hayır"},
+  {"id": "tesekkur",  "name": "Teşekkürler", "text": "Teşekkür ederim"},
+  {"id": "yardim",    "name": "Yardım!",     "text": "Lütfen bana yardım edin"},
+  {"id": "su",        "name": "Su",          "text": "Su içmek istiyorum"},
+  {"id": "yemek",     "name": "Yemek",       "text": "Acıktım, yemek yemek istiyorum"},
+  {"id": "tuvalet",   "name": "Tuvalet",     "text": "Tuvalete gitmem gerekiyor"},
+  {"id": "aci",       "name": "Acı var",     "text": "Acı çekiyorum, lütfen doktoru arayın"},
+  {"id": "merhaba",   "name": "Merhaba",     "text": "Merhaba, nasılsınız?"},
+  {"id": "iyiyim",    "name": "İyiyim",      "text": "İyiyim, teşekkür ederim"},
+  {"id": "yorgun",    "name": "Yorgunum",    "text": "Çok yorgunum, dinlenmem gerekiyor"},
+  {"id": "seviyorum", "name": "Seviyorum",   "text": "Seni çok seviyorum"},
+  {"id": "soguk",     "name": "Soğudum",     "text": "Soğudum, bir battaniye alabilir misiniz?"},
+  {"id": "sicak",     "name": "Sıcak",       "text": "Çok sıcak, pencereyi açabilir misiniz?"},
+  {"id": "iyi_gun",   "name": "İyi günler",  "text": "İyi günler"}
+]

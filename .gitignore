@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Kişisel / hassas veriler
+data/config.json
+data/calibration.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Loglar
+*.log
