@@ -44,7 +44,7 @@ Küçük bir projektörle klavye herhangi bir yüzeye (duvar, masa, koltuk kolu)
 
 ```bash
 # Depoyu klonla
-git clone https://github.com/KULLANICI_ADI/BlinkOS.git
+git clone https://github.com/dbeyzade/BlinkOS.git
 cd BlinkOS
 
 # Bağımlılıkları yükle
